@@ -1,0 +1,625 @@
+{
+  "version": "1.0",
+  "genre": "Hypertrance",
+  "stages": [
+    {
+      "id": "01",
+      "name": "制作環境の構築",
+      "output": "Hypertrance制作テンプレート",
+      "skills": [
+        {
+          "id": "ht1",
+          "name": "Ableton Live基本操作",
+          "purpose": "Hypertrance制作でクリップを録音してループ再生できるようにする",
+          "content": "ビュー切替と再生範囲",
+          "tools": "Ableton Live 12 Suite",
+          "theory": "ビュー切替と再生範囲を自分の言葉で説明できる",
+          "practice": "クリップを録音してループ再生",
+          "requires": []
+        },
+        {
+          "id": "ht2",
+          "name": "プロジェクト管理",
+          "purpose": "Hypertrance制作で別版を保存し素材を再読込できるようにする",
+          "content": "Collect All and Saveと版管理",
+          "tools": "Ableton Live 12 Suite",
+          "theory": "Collect All and Saveと版管理を自分の言葉で説明できる",
+          "practice": "別版を保存し素材を再読込",
+          "requires": [
+            "ht1"
+          ]
+        },
+        {
+          "id": "ht3",
+          "name": "制作テンプレート",
+          "purpose": "Hypertrance制作でドラム・低音・リードの雛形を保存できるようにする",
+          "content": "トラックとReturnの構成",
+          "tools": "Ableton Live 12 Suite",
+          "theory": "トラックとReturnの構成を自分の言葉で説明できる",
+          "practice": "ドラム・低音・リードの雛形を保存",
+          "requires": [
+            "ht2"
+          ]
+        },
+        {
+          "id": "ht4",
+          "name": "素材管理",
+          "purpose": "Hypertrance制作でキック候補をコレクションに登録できるようにする",
+          "content": "ブラウザの分類と試聴",
+          "tools": "Ableton Live 12 Suite",
+          "theory": "ブラウザの分類と試聴を自分の言葉で説明できる",
+          "practice": "キック候補をコレクションに登録",
+          "requires": [
+            "ht3"
+          ]
+        },
+        {
+          "id": "ht5",
+          "name": "アイデア保存",
+          "purpose": "Hypertrance制作で旋律を保存し新規セットに配置できるようにする",
+          "content": "クリップ保存と命名",
+          "tools": "Ableton Live 12 Suite",
+          "theory": "クリップ保存と命名を自分の言葉で説明できる",
+          "practice": "旋律を保存し新規セットに配置",
+          "requires": [
+            "ht4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "8小節の世界",
+      "output": "8小節ループ",
+      "skills": [
+        {
+          "id": "ht6",
+          "name": "セッションビュー",
+          "purpose": "Hypertrance制作で複数クリップを同時再生できるようにする",
+          "content": "シーンと発音タイミング",
+          "tools": "Ableton Live、Nexus、Scaler 3",
+          "theory": "シーンと発音タイミングを自分の言葉で説明できる",
+          "practice": "複数クリップを同時再生",
+          "requires": [
+            "ht5"
+          ]
+        },
+        {
+          "id": "ht7",
+          "name": "MIDI編集",
+          "purpose": "Hypertrance制作で8小節のノートの強弱を編集できるようにする",
+          "content": "グリッドとベロシティ",
+          "tools": "Ableton Live、Nexus、Scaler 3",
+          "theory": "グリッドとベロシティを自分の言葉で説明できる",
+          "practice": "8小節のノートの強弱を編集",
+          "requires": [
+            "ht6"
+          ]
+        },
+        {
+          "id": "ht8",
+          "name": "コード進行",
+          "purpose": "Hypertrance制作で4コードを8小節に配置できるようにする",
+          "content": "キーと共通音",
+          "tools": "Ableton Live、Nexus、Scaler 3",
+          "theory": "キーと共通音を自分の言葉で説明できる",
+          "practice": "4コードを8小節に配置",
+          "requires": [
+            "ht7"
+          ]
+        },
+        {
+          "id": "ht9",
+          "name": "メロディ制作",
+          "purpose": "Hypertrance制作で後半に変化のある旋律を録音できるようにする",
+          "content": "反復と終止音",
+          "tools": "Ableton Live、Nexus、Scaler 3",
+          "theory": "反復と終止音を自分の言葉で説明できる",
+          "practice": "後半に変化のある旋律を録音",
+          "requires": [
+            "ht8"
+          ]
+        },
+        {
+          "id": "ht10",
+          "name": "ベースライン",
+          "purpose": "Hypertrance制作でコードに合わせ裏拍の低音を配置できるようにする",
+          "content": "ルートと裏拍",
+          "tools": "Ableton Live、Nexus、Scaler 3",
+          "theory": "ルートと裏拍を自分の言葉で説明できる",
+          "practice": "コードに合わせ裏拍の低音を配置",
+          "requires": [
+            "ht9"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Hypertranceの心臓部",
+      "output": "16小節ドロップ",
+      "skills": [
+        {
+          "id": "ht11",
+          "name": "キック",
+          "purpose": "Hypertrance制作で低音と重ならない長さに調整できるようにする",
+          "content": "アタックと余韻",
+          "tools": "Drum Rack、Simpler、Serum 2、Ableton Compressor",
+          "theory": "アタックと余韻を自分の言葉で説明できる",
+          "practice": "低音と重ならない長さに調整",
+          "requires": [
+            "ht10"
+          ]
+        },
+        {
+          "id": "ht12",
+          "name": "ドラム制作",
+          "purpose": "Hypertrance制作でハットとクラップを加え16小節に展開できるようにする",
+          "content": "四つ打ちと裏打ち",
+          "tools": "Drum Rack、Simpler、Serum 2、Ableton Compressor",
+          "theory": "四つ打ちと裏打ちを自分の言葉で説明できる",
+          "practice": "ハットとクラップを加え16小節に展開",
+          "requires": [
+            "ht11"
+          ]
+        },
+        {
+          "id": "ht13",
+          "name": "ベース制作",
+          "purpose": "Hypertrance制作で短いベースを16小節配置できるようにする",
+          "content": "音域とゲート長",
+          "tools": "Drum Rack、Simpler、Serum 2、Ableton Compressor",
+          "theory": "音域とゲート長を自分の言葉で説明できる",
+          "practice": "短いベースを16小節配置",
+          "requires": [
+            "ht12"
+          ]
+        },
+        {
+          "id": "ht14",
+          "name": "サイドチェイン",
+          "purpose": "Hypertrance制作でキックに合わせベースを減衰できるようにする",
+          "content": "検出信号とリリース",
+          "tools": "Drum Rack、Simpler、Serum 2、Ableton Compressor",
+          "theory": "検出信号とリリースを自分の言葉で説明できる",
+          "practice": "キックに合わせベースを減衰",
+          "requires": [
+            "ht13"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "シンセサイザー",
+      "output": "基本音色の自作",
+      "skills": [
+        {
+          "id": "ht15",
+          "name": "Oscillator",
+          "purpose": "Hypertrance制作で鋸歯状波でリードを作成できるようにする",
+          "content": "波形と倍音",
+          "tools": "Serum 2",
+          "theory": "波形と倍音を自分の言葉で説明できる",
+          "practice": "鋸歯状波でリードを作成",
+          "requires": [
+            "ht14"
+          ]
+        },
+        {
+          "id": "ht16",
+          "name": "Wavetable",
+          "purpose": "Hypertrance制作で位置を動かし2つの質感を比較できるようにする",
+          "content": "波形位置による変化",
+          "tools": "Serum 2",
+          "theory": "波形位置による変化を自分の言葉で説明できる",
+          "practice": "位置を動かし2つの質感を比較",
+          "requires": [
+            "ht15"
+          ]
+        },
+        {
+          "id": "ht17",
+          "name": "Filter",
+          "purpose": "Hypertrance制作で高域を徐々に開く音を保存できるようにする",
+          "content": "カットオフと共振",
+          "tools": "Serum 2",
+          "theory": "カットオフと共振を自分の言葉で説明できる",
+          "practice": "高域を徐々に開く音を保存",
+          "requires": [
+            "ht16"
+          ]
+        },
+        {
+          "id": "ht18",
+          "name": "ADSR",
+          "purpose": "Hypertrance制作で短音と持続音を作り分けられるようにする",
+          "content": "音量包絡の4段階",
+          "tools": "Serum 2",
+          "theory": "音量包絡の4段階を自分の言葉で説明できる",
+          "practice": "短音と持続音を作り分け",
+          "requires": [
+            "ht17"
+          ]
+        },
+        {
+          "id": "ht19",
+          "name": "LFO",
+          "purpose": "Hypertrance制作で拍に同期した周期変化を設定できるようにする",
+          "content": "周期と同期",
+          "tools": "Serum 2",
+          "theory": "周期と同期を自分の言葉で説明できる",
+          "practice": "拍に同期した周期変化を設定",
+          "requires": [
+            "ht18"
+          ]
+        },
+        {
+          "id": "ht20",
+          "name": "Unison",
+          "purpose": "Hypertrance制作で広がりを調整しモノでも試聴できるようにする",
+          "content": "声部数とデチューン",
+          "tools": "Serum 2",
+          "theory": "声部数とデチューンを自分の言葉で説明できる",
+          "practice": "広がりを調整しモノでも試聴",
+          "requires": [
+            "ht19"
+          ]
+        },
+        {
+          "id": "ht21",
+          "name": "Modulation",
+          "purpose": "Hypertrance制作でマクロで明るさを制御できるようにする",
+          "content": "変調先と深さ",
+          "tools": "Serum 2",
+          "theory": "変調先と深さを自分の言葉で説明できる",
+          "practice": "マクロで明るさを制御",
+          "requires": [
+            "ht20"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "サウンドデザイン",
+      "output": "Hypertrance用プリセットの制作と楽曲への導入",
+      "skills": [
+        {
+          "id": "ht22",
+          "name": "Supersaw",
+          "purpose": "Hypertrance制作で厚い主旋律をドロップに配置できるようにする",
+          "content": "鋸歯状波の重ね方",
+          "tools": "Serum 2、Saturator",
+          "theory": "鋸歯状波の重ね方を自分の言葉で説明できる",
+          "practice": "厚い主旋律をドロップに配置",
+          "requires": [
+            "ht21"
+          ]
+        },
+        {
+          "id": "ht23",
+          "name": "Pluck",
+          "purpose": "Hypertrance制作で粒立つ分散和音を配置できるようにする",
+          "content": "短い減衰とフィルター包絡",
+          "tools": "Serum 2、Saturator",
+          "theory": "短い減衰とフィルター包絡を自分の言葉で説明できる",
+          "practice": "粒立つ分散和音を配置",
+          "requires": [
+            "ht22"
+          ]
+        },
+        {
+          "id": "ht24",
+          "name": "303 Acid Bass",
+          "purpose": "Hypertrance制作で滑る単音フレーズを作成できるようにする",
+          "content": "共振とスライド",
+          "tools": "Serum 2、Saturator",
+          "theory": "共振とスライドを自分の言葉で説明できる",
+          "practice": "滑る単音フレーズを作成",
+          "requires": [
+            "ht23"
+          ]
+        },
+        {
+          "id": "ht25",
+          "name": "Modern Acid Bass",
+          "purpose": "Hypertrance制作で歪み量を変え展開を作成できるようにする",
+          "content": "歪みと高域の制御",
+          "tools": "Serum 2、Saturator",
+          "theory": "歪みと高域の制御を自分の言葉で説明できる",
+          "practice": "歪み量を変え展開を作成",
+          "requires": [
+            "ht24"
+          ]
+        },
+        {
+          "id": "ht26",
+          "name": "Rolling Bass",
+          "purpose": "Hypertrance制作でキックを避ける反復を配置できるようにする",
+          "content": "16分の休符と強弱",
+          "tools": "Serum 2、Saturator",
+          "theory": "16分の休符と強弱を自分の言葉で説明できる",
+          "practice": "キックを避ける反復を配置",
+          "requires": [
+            "ht25"
+          ]
+        },
+        {
+          "id": "ht27",
+          "name": "Sub Bass",
+          "purpose": "Hypertrance制作で主低音に合わせ単音を配置できるようにする",
+          "content": "正弦波とオクターブ",
+          "tools": "Serum 2、Saturator",
+          "theory": "正弦波とオクターブを自分の言葉で説明できる",
+          "practice": "主低音に合わせ単音を配置",
+          "requires": [
+            "ht26"
+          ]
+        },
+        {
+          "id": "ht28",
+          "name": "Pad",
+          "purpose": "Hypertrance制作でブレイクに持続和音を配置できるようにする",
+          "content": "遅い立ち上がりと余韻",
+          "tools": "Serum 2、Saturator",
+          "theory": "遅い立ち上がりと余韻を自分の言葉で説明できる",
+          "practice": "ブレイクに持続和音を配置",
+          "requires": [
+            "ht27"
+          ]
+        },
+        {
+          "id": "ht29",
+          "name": "Arpeggio",
+          "purpose": "Hypertrance制作でコード音を16分で循環できるようにする",
+          "content": "音順と同期レート",
+          "tools": "Serum 2、Saturator",
+          "theory": "音順と同期レートを自分の言葉で説明できる",
+          "practice": "コード音を16分で循環",
+          "requires": [
+            "ht28"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "楽曲の展開",
+      "output": "楽曲全体のアレンジ",
+      "skills": [
+        {
+          "id": "ht30",
+          "name": "Intro",
+          "purpose": "Hypertrance制作で打楽器から始まる導入を配置できるようにする",
+          "content": "導入の密度",
+          "tools": "Ableton Live、Echo、Pro-R 2",
+          "theory": "導入の密度を自分の言葉で説明できる",
+          "practice": "打楽器から始まる導入を配置",
+          "requires": [
+            "ht29"
+          ]
+        },
+        {
+          "id": "ht31",
+          "name": "Breakdown",
+          "purpose": "Hypertrance制作でキックを抜き旋律を提示できるようにする",
+          "content": "低域の抜き方",
+          "tools": "Ableton Live、Echo、Pro-R 2",
+          "theory": "低域の抜き方を自分の言葉で説明できる",
+          "practice": "キックを抜き旋律を提示",
+          "requires": [
+            "ht30"
+          ]
+        },
+        {
+          "id": "ht32",
+          "name": "Build Up",
+          "purpose": "Hypertrance制作でスネアの間隔を徐々に短縮できるようにする",
+          "content": "緊張感と細分化",
+          "tools": "Ableton Live、Echo、Pro-R 2",
+          "theory": "緊張感と細分化を自分の言葉で説明できる",
+          "practice": "スネアの間隔を徐々に短縮",
+          "requires": [
+            "ht31"
+          ]
+        },
+        {
+          "id": "ht33",
+          "name": "Drop",
+          "purpose": "Hypertrance制作で低音と主旋律を同時に戻せるようにする",
+          "content": "解放感と主題の再提示",
+          "tools": "Ableton Live、Echo、Pro-R 2",
+          "theory": "解放感と主題の再提示を自分の言葉で説明できる",
+          "practice": "低音と主旋律を同時に戻す",
+          "requires": [
+            "ht32"
+          ]
+        },
+        {
+          "id": "ht34",
+          "name": "Outro",
+          "purpose": "Hypertrance制作で要素を減らし自然に終止できるようにする",
+          "content": "終結と残響",
+          "tools": "Ableton Live、Echo、Pro-R 2",
+          "theory": "終結と残響を自分の言葉で説明できる",
+          "practice": "要素を減らし自然に終止",
+          "requires": [
+            "ht33"
+          ]
+        },
+        {
+          "id": "ht35",
+          "name": "Automation",
+          "purpose": "Hypertrance制作で音色変化を曲線で記録できるようにする",
+          "content": "変化の始点と終点",
+          "tools": "Ableton Live、Echo、Pro-R 2",
+          "theory": "変化の始点と終点を自分の言葉で説明できる",
+          "practice": "音色変化を曲線で記録",
+          "requires": [
+            "ht34"
+          ]
+        },
+        {
+          "id": "ht36",
+          "name": "Transition",
+          "purpose": "Hypertrance制作で境界に逆再生音を配置できるようにする",
+          "content": "区切りの予告",
+          "tools": "Ableton Live、Echo、Pro-R 2",
+          "theory": "区切りの予告を自分の言葉で説明できる",
+          "practice": "境界に逆再生音を配置",
+          "requires": [
+            "ht35"
+          ]
+        },
+        {
+          "id": "ht37",
+          "name": "空間演出",
+          "purpose": "Hypertrance制作で休符にエコーを残せるようにする",
+          "content": "反射と残響時間",
+          "tools": "Ableton Live、Echo、Pro-R 2",
+          "theory": "反射と残響時間を自分の言葉で説明できる",
+          "practice": "休符にエコーを残す",
+          "requires": [
+            "ht36"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "name": "ミックス・マスター",
+      "output": "ミックス・マスタリング済み楽曲",
+      "skills": [
+        {
+          "id": "ht38",
+          "name": "音量バランス",
+          "purpose": "Hypertrance制作でマスターが飽和しない比率に調整できるようにする",
+          "content": "ピークと余裕",
+          "tools": "Pro-Q 4、Utility、Compressor、MetricAB、Insight 2、Ozone",
+          "theory": "ピークと余裕を自分の言葉で説明できる",
+          "practice": "マスターが飽和しない比率に調整",
+          "requires": [
+            "ht37"
+          ]
+        },
+        {
+          "id": "ht39",
+          "name": "EQ",
+          "purpose": "Hypertrance制作で不要な低域を削り前後を比較できるようにする",
+          "content": "帯域のマスキング",
+          "tools": "Pro-Q 4、Utility、Compressor、MetricAB、Insight 2、Ozone",
+          "theory": "帯域のマスキングを自分の言葉で説明できる",
+          "practice": "不要な低域を削り前後を比較",
+          "requires": [
+            "ht38"
+          ]
+        },
+        {
+          "id": "ht40",
+          "name": "キックとベースの分離",
+          "purpose": "Hypertrance制作で低域を単独と同時で比較し調整できるようにする",
+          "content": "発音位置と周波数の競合",
+          "tools": "Pro-Q 4、Utility、Compressor、MetricAB、Insight 2、Ozone",
+          "theory": "発音位置と周波数の競合を自分の言葉で説明できる",
+          "practice": "低域を単独と同時で比較し調整",
+          "requires": [
+            "ht39"
+          ]
+        },
+        {
+          "id": "ht41",
+          "name": "ステレオ",
+          "purpose": "Hypertrance制作でモノで主旋律の残り方を確認できるようにする",
+          "content": "左右幅と位相",
+          "tools": "Pro-Q 4、Utility、Compressor、MetricAB、Insight 2、Ozone",
+          "theory": "左右幅と位相を自分の言葉で説明できる",
+          "practice": "モノで主旋律の残り方を確認",
+          "requires": [
+            "ht40"
+          ]
+        },
+        {
+          "id": "ht42",
+          "name": "コンプレッション",
+          "purpose": "Hypertrance制作で打音を残してピークを抑制できるようにする",
+          "content": "閾値とアタック",
+          "tools": "Pro-Q 4、Utility、Compressor、MetricAB、Insight 2、Ozone",
+          "theory": "閾値とアタックを自分の言葉で説明できる",
+          "practice": "打音を残してピークを抑制",
+          "requires": [
+            "ht41"
+          ]
+        },
+        {
+          "id": "ht43",
+          "name": "LUFS",
+          "purpose": "Hypertrance制作で全曲再生し統合値を記録できるようにする",
+          "content": "瞬間値と統合値",
+          "tools": "Pro-Q 4、Utility、Compressor、MetricAB、Insight 2、Ozone",
+          "theory": "瞬間値と統合値を自分の言葉で説明できる",
+          "practice": "全曲再生し統合値を記録",
+          "requires": [
+            "ht42"
+          ]
+        },
+        {
+          "id": "ht44",
+          "name": "Limiter",
+          "purpose": "Hypertrance制作で歪みを聴きながら上限を設定できるようにする",
+          "content": "出力上限と圧縮量",
+          "tools": "Pro-Q 4、Utility、Compressor、MetricAB、Insight 2、Ozone",
+          "theory": "出力上限と圧縮量を自分の言葉で説明できる",
+          "practice": "歪みを聴きながら上限を設定",
+          "requires": [
+            "ht43"
+          ]
+        },
+        {
+          "id": "ht45",
+          "name": "書き出し",
+          "purpose": "Hypertrance制作でWAVを再読込し冒頭と末尾を確認できるようにする",
+          "content": "レンダー範囲と形式",
+          "tools": "Pro-Q 4、Utility、Compressor、MetricAB、Insight 2、Ozone",
+          "theory": "レンダー範囲と形式を自分の言葉で説明できる",
+          "practice": "WAVを再読込し冒頭と末尾を確認",
+          "requires": [
+            "ht44"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "name": "制作能力の定着",
+      "output": "第2曲・第3曲",
+      "skills": [
+        {
+          "id": "ht46",
+          "name": "Hypertrance第2曲完成",
+          "purpose": "Hypertrance制作で第2曲を書き出して通し試聴できるようにする",
+          "content": "前作の改善点と構成",
+          "tools": "Ableton Live 12 Suite",
+          "theory": "前作の改善点と構成を自分の言葉で説明できる",
+          "practice": "第2曲を書き出して通し試聴",
+          "requires": [
+            "ht45"
+          ]
+        },
+        {
+          "id": "ht47",
+          "name": "Hypertrance第3曲完成",
+          "purpose": "Hypertrance制作で第3曲を書き出して通し試聴できるようにする",
+          "content": "独自音色と展開の再現",
+          "tools": "Ableton Live 12 Suite",
+          "theory": "独自音色と展開の再現を自分の言葉で説明できる",
+          "practice": "第3曲を書き出して通し試聴",
+          "requires": [
+            "ht46"
+          ]
+        }
+      ]
+    }
+  ]
+}
+
